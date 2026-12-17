@@ -1,5 +1,7 @@
 # TinyCloud
 
+[![TinyCloud Tests](https://github.com/ShreyPa/TinyCloud/actions/workflows/test.yml/badge.svg)](https://github.com/ShreyPa/TinyCloud/actions/workflows/test.yml)
+
 A lightweight container management platform built with Python, Flask, Docker, and PostgreSQL.
 
 TinyCloud provides a REST API for managing application records, controlling Docker containers, and synchronizing application state with the underlying container infrastructure.
@@ -21,7 +23,7 @@ The platform connects application metadata stored in PostgreSQL with real Docker
 - PostgreSQL persistence using Docker volumes.
 - Environment-based configuration and secret management.
 - Automated development and testing scripts.
-- 48 passing automated tests covering API functionality, Docker operations, database integration, and error handling.
+- 49 passing automated tests covering API functionality, Docker operations, database integration, and error handling.
 
 ## Tech Stack
 
@@ -269,7 +271,7 @@ If Docker is unavailable or the linked container cannot be found, the existing a
 
 ## Testing
 
-TinyCloud includes 48 passing automated tests covering:
+TinyCloud includes 49 passing automated tests covering:
 
 - Application CRUD operations.
 - Database connectivity.
