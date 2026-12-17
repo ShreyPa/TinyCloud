@@ -54,6 +54,7 @@ jobs:
               id SERIAL PRIMARY KEY,
               name VARCHAR(100) UNIQUE NOT NULL,
               status VARCHAR(20) NOT NULL DEFAULT 'stopped',
+              container_id VARCHAR(64),
               CONSTRAINT valid_status
                   CHECK (status IN ('running', 'stopped'))
           );
